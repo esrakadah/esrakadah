@@ -63,8 +63,8 @@ HERO = {
 STAT_TILES = [
     {"eyebrow": "Named by Google", "figure": "GDE", "caption": ["Developer Expert,", "Flutter and Dart"],
      "alt": "GDE: Google Developer Expert for Flutter and Dart."},
-    {"eyebrow": "On stage", "figure": "20+", "caption": ["Talks & workshops", "since 2022"],
-     "alt": "20+ talks and workshops since 2022."},
+    {"eyebrow": "On stage", "figure": "30+", "caption": ["Talks & workshops", "since 2022"],
+     "alt": "30+ talks and workshops since 2022."},
     {"eyebrow": "Packt book, 2024", "figure": "Book", "caption": ["Co-author, Flutter", "Design Patterns", "and Best Practices"],
      "alt": "Book: co-author of Flutter Design Patterns and Best Practices, Packt 2024."},
     {"eyebrow": "Since May 2025", "figure": "29", "caption": ["Episodes, Flutter", "Community AI", "Circle stream"],
@@ -72,7 +72,7 @@ STAT_TILES = [
 ]
 
 SECTION_HEADINGS = {
-    "now": ("Now.", "Where I'll be next."),
+    "now": ("Now.", "Seven DevFests in five weeks."),
     "work": ("Work.", "Flutter and Gemini, shipped."),
     "stage": ("On stage.", "Talks and workshops."),
     "writing": ("Writing.", "Notes from building it."),

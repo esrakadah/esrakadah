@@ -32,7 +32,7 @@
       <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/apple/stats-compact-dark.svg" />
       <source media="(max-width: 767px)" srcset="assets/apple/stats-compact-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="assets/apple/stats-dark.svg" />
-      <img src="assets/apple/stats-light.svg" alt="GDE: Google Developer Expert for Flutter and Dart. 20+ talks and workshops since 2022. Co-author of Flutter Design Patterns and Best Practices, Packt 2024. 29 episodes of the Flutter Community AI Circle stream, which I co-host, live since May 2025." width="100%" />
+      <img src="assets/apple/stats-light.svg" alt="GDE: Google Developer Expert for Flutter and Dart. 30+ talks and workshops since 2022. Co-author of Flutter Design Patterns and Best Practices, Packt 2024. 29 episodes of the Flutter Community AI Circle stream, which I co-host, live since May 2025." width="100%" />
     </picture>
   </a>
 </p>
@@ -43,14 +43,13 @@
   <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/apple/heading-now-compact-dark.svg" />
   <source media="(max-width: 767px)" srcset="assets/apple/heading-now-compact-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/apple/heading-now-dark.svg" />
-  <img src="assets/apple/heading-now-light.svg" alt="Now. Where I'll be next." width="100%" />
+  <img src="assets/apple/heading-now-light.svg" alt="Now. Seven DevFests in five weeks." width="100%" />
 </picture>
 
-- **Sat 14 Nov** · [DevFest Berlin](https://2026.devfest-berlin.de), Germany<br />🎤 My talk "Dressing Up AI", then the Vibe Lounge: come build an app with Gemini
-- **Sun 15 Nov** · DevFest Gaziantep, Türkiye<br />🛠️ Flutter + Gemini workshop, in Turkish
-- **Sat 21 Nov** · DevFest Konya, Türkiye<br />🎤 Backyard Barista on Cloud Run
-- **Sun 29 Nov** · DevFest Eskişehir, Türkiye<br />🎤 Backyard Barista on Cloud Run
-- **Fri 11 Dec** · DevFest Adana, Türkiye<br />🎤 AI-Powered Applications with Flutter
+I spent the 2026 DevFest season on the road: seven cities between 14 Nov and 19 Dec, from Berlin to Istanbul 🧳<br />
+Berlin · Gaziantep · Konya · Eskişehir · İzmir · Adana · Istanbul
+
+The talks and their code are under **On stage** below. 2027 dates go up here once they are confirmed.
 
 <br />
 
@@ -68,8 +67,8 @@
 </p>
 
 - [**Backyard Barista**](https://backyard-barista-389486729482.europe-west3.run.app) · a two-player café game in Flutter on Cloud Run. Gemini judges every order and catches the salt you sneak into a sweet latte 🙈 [Code&nbsp;›](https://github.com/esrakadah/devfest-2026-backyard-barista-cloudrun)
-- 🤖 [**Genkit + MCP agent**](https://dev.to/gde/human-in-the-loop-agents-in-pure-dart-genkit-mcp-and-an-approval-gate-on-cloud-run-4gmc) · pure Dart, and paid orders wait until a person says yes. I hit a bug on the way and [fixed it upstream](https://github.com/genkit-ai/genkit-dart/pull/658)
-- 🎬 **SoundStage** · every take of one song, lined up by a Dart FFT right on the iPhone
+- 🤖 [**Genkit + MCP agent**](https://dev.to/gde/human-in-the-loop-agents-in-pure-dart-genkit-mcp-and-an-approval-gate-on-cloud-run-4gmc) · pure Dart, and paid orders wait until a person says yes. I hit a bug on the way and [fixed it upstream](https://github.com/genkit-ai/genkit-dart/pull/658) [Code&nbsp;›](https://github.com/esrakadah/genkit_dart_agents_cloudrun)
+- 🎬 [**SoundStage**](https://github.com/esrakadah/soundstage-cloud-ai) · every take of one song, lined up by a Dart FFT right on the iPhone
 - 👗 [**modemoiselle**](https://modemoiselle.web.app) · my wardrobe app, Flutter and Gemini, live on the web
 - 📄 **Document Processor** at Antigua · Gemini on Vertex AI reads German property PDFs and flags a risk only when it can quote the document
 - ⚡️ **EV charging app** · one Flutter codebase that ships as many white-label brands
@@ -81,6 +80,8 @@
 
 - 🎙️ [**flutter_voice_bridge**](https://github.com/esrakadah/flutter_voice_bridge) · Flutter below the widget layer: platform channels, a C++ FFI wrapper around whisper.cpp, offline transcription on an isolate
 - 🗣️ [**esra-whisper-recorder**](https://github.com/esrakadah/esra-whisper-recorder) · offline voice recorder and transcriber for macOS, made for my English, German and Turkish mix
+- 🎬 [**soundstage-cloud-ai**](https://github.com/esrakadah/soundstage-cloud-ai) · SoundStage in four stages: Dart audio DSP, Web Audio, a Cloud Run pipeline, audio RAG, and Gemma with Google ADK
+- 🤖 [**genkit_dart_agents_cloudrun**](https://github.com/esrakadah/genkit_dart_agents_cloudrun) · a field service agent in Dart: Genkit flows, an MCP back office, served on Cloud Run
 - 🧪 [**patrol-mcp-guide**](https://github.com/esrakadah/patrol-mcp-guide) · AI-assisted Flutter E2E tests with Patrol and MCP
 - 🔍 [**agy-setup-audit**](https://github.com/esrakadah/agy-setup-audit) · read-only audit script, branch guard hook and templates for Google Antigravity
 - 🛂 [**databricks-price-passport**](https://github.com/esrakadah/databricks-price-passport) · hourly energy prices, each with a passport of the model that made it. Work in progress
@@ -103,16 +104,22 @@
   <sub>Build with Gemini 2026 · DevFest Istanbul 2025 · Flutter Connection 2024, Paris</sub>
 </p>
 
-- 🛠️ [**Google Cloud Build with Gemini, Track 2**](https://esratech.com/build-with-gemini-antigravity/) · facilitator, Oct 2026
-- 🎤 [**Is Flutter a Smart Bet in an AI-Driven Job Market?**](https://www.nextappcon.com/) · roundtable with Ivanna Kaceviča at next.app devCon, Oct 2026
-- 🎤 **Beyond Chatbots: When AI Owns the Interface** · Flutter Berlin Meetup, Aug 2026
-- 🎤 **Beyond Chatbots: Building Agentic Interfaces with Flutter GenUI and A2UI** · Google Cloud Builders Day Berlin, Mar 2026
-- 🎤 **The Flutter Way: FFI, Pigeon & On-Device AI** · DevFest Istanbul, Edirne and Konya, 2025
+- 🎤 **Flutter SoundStage: High-Performance Audio Synthesis, Web Audio and Real-Time Visualization** · DevFest Istanbul, Dec 2026 · [Code&nbsp;›](https://github.com/esrakadah/soundstage-cloud-ai)
+- 🎤 **AI-Powered Applications with Flutter: Building Real-World Features with Gemini and Firebase AI** · DevFest Adana, Dec 2026
+- 🎤 **Backyard Barista on Cloud Run** · DevFest Konya and İzmir, Nov and Dec 2026 · [Code&nbsp;›](https://github.com/esrakadah/devfest-2026-backyard-barista-cloudrun)
+- 🎤 **Dressing Up AI: What Shipping a Flutter + Gemini App Taught Me** · DevFest Berlin and Eskişehir, Nov 2026
+- 🛠️ **Flutter + Gemini workshop, in Turkish** · DevFest Gaziantep, Nov 2026 · [Workshop&nbsp;›](https://esrakadah.github.io/devfest-gaziantep-2026-atolye/)
+- 🛠️ **Vibe Lounge: build an app with Gemini** · DevFest Berlin, Nov 2026 · [Guide&nbsp;›](https://github.com/esrakadah/devfest-berlin-2026-vibe-lounge)
 
 <details>
 <summary><b>All talks, workshops and sessions</b></summary>
 <br />
 
+- 🛠️ [**Google Cloud Build with Gemini, Track 2**](https://esratech.com/build-with-gemini-antigravity/) · facilitator, Oct 2026
+- 🎤 [**Is Flutter a Smart Bet in an AI-Driven Job Market?**](https://www.nextappcon.com/) · roundtable with Ivanna Kaceviča at next.app devCon, Oct 2026
+- 🎤 **Beyond Chatbots: When AI Owns the Interface** · Flutter Berlin Meetup, Aug 2026
+- 🎤 **Beyond Chatbots: Building Agentic Interfaces with Flutter GenUI and A2UI** · Google Cloud Builders Day Berlin, Mar 2026
+- 🎤 **The Flutter Way: FFI, Pigeon & On-Device AI** · DevFest Istanbul, Edirne and Konya, 2025
 - 🎤 **Flutter at Native Speed: The FFI and Platform Channels Way** · DevFest Berlin 2024 and 2025, DevFest Kocaeli 2025, Flutter Heroes 2024 (Turin), GDG Berlin
 - 📺 [**Flutter Vibes Only**](https://www.youtube.com/watch?v=GiqqJdZaqPk) · vibe-coding workshop with Ivanna Kaceviča, FlutterCon EU 2025 and Flutter & Friends 2025
 - 🌸 [**Flutter Vibes Only for Groundbreaker Talents**](https://www.linkedin.com/posts/be-a-groundbreaker_flutter-womenintech-aiintech-activity-7402633497124745216-3TWD) · mentoring scholarship recipients, online, Dec 2025
