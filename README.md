@@ -11,7 +11,7 @@
 
 <p align="center">
   I build production Flutter apps with AI inside them, and show how on stage 🎤<br />
-  Tech Lead at <a href="https://antigua-mobile.com/de/">Antigua Mobile</a>, Berlin 🇩🇪
+  Tech Lead at <a href="https://antigua-mobile.com/de/">Antigua Mobile</a> (03.2024 - 12.2026), Berlin 🇩🇪
 </p>
 
 <p align="center">
