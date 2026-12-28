@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <sub>🚀 Open to new roles from January 2027: permanent or freelance, Berlin hybrid or remote.</sub>
+  <sub>🚀 Open to new roles from February 2027: permanent or freelance, Berlin hybrid or remote.</sub>
 </p>
 
 <br />
