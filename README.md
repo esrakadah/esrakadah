@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <sub>🚀 Open to new roles from January 2027: permanent or freelance, Berlin hybrid or remote.</sub>
+  <sub>🚀 Open to new roles from February 2027: permanent or freelance, Berlin hybrid or remote.</sub>
 </p>
 
 <br />
@@ -32,7 +32,7 @@
       <source media="(prefers-color-scheme: dark) and (max-width: 767px)" srcset="assets/apple/stats-compact-dark.svg" />
       <source media="(max-width: 767px)" srcset="assets/apple/stats-compact-light.svg" />
       <source media="(prefers-color-scheme: dark)" srcset="assets/apple/stats-dark.svg" />
-      <img src="assets/apple/stats-light.svg" alt="GDE: Google Developer Expert for Flutter and Dart. 30+ talks and workshops since 2022. Co-author of Flutter Design Patterns and Best Practices, Packt 2024. 29 episodes of the Flutter Community AI Circle stream, which I co-host, live since May 2025." width="100%" />
+      <img src="assets/apple/stats-light.svg" alt="GDE: Google Developer Expert for Flutter and Dart. 60+ talks and workshops. Co-author of Flutter Design Patterns and Best Practices, Packt 2024. 29 episodes of the Flutter Community AI Circle stream, which I co-host, live since May 2025." width="100%" />
     </picture>
   </a>
 </p>
